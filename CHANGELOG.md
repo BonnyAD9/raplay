@@ -1,5 +1,9 @@
 # Changelog
 
+## future
+### Fixes
+- Fix panic when source provided current position larger than length.
+
 ## v0.6.1
 ### New features
 - Add shortcut method for opening files with `Symph::open`.

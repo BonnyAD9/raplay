@@ -263,7 +263,7 @@ impl Mixer {
         .then(|| {
             src.as_ref()
                 .and_then(|t| t.get_time())
-                .map(|ts| ts.total - ts.current)
+                .map(|ts| ts.total.saturating_sub(ts.current))
                 .and_then(|t| (t <= controls.prefetch).then_some(t))
         })
         .flatten();
