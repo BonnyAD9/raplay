@@ -1,4 +1,5 @@
 # TODO
+- Make symphonia optional
 
 ## On Breaking Change
 - Make errors `#[non_exhaustive]`
