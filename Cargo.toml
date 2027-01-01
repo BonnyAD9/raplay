@@ -4,7 +4,6 @@ version = "0.6.2"
 edition = "2024"
 license = "GPL-3.0"
 description = "Library for playing audio"
-homepage = "https://github.com/BonnyAD9/raplay"
 repository = "https://github.com/BonnyAD9/raplay"
 readme = "README.md"
 keywords = ["audio"]
